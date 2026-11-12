@@ -1,0 +1,7 @@
+# 全部文本一律 LF：check.py 的「生成物是否同步」是逐字节比对，CRLF 会让它在 Windows 上假红。
+* text=auto eol=lf
+*.svg text eol=lf
+*.py text eol=lf
+*.kt text eol=lf
+*.txt text eol=lf
+*.md text eol=lf

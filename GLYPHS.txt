@@ -1,0 +1,25 @@
+# 控件底纹图形名单 —— 顺序即拼版顺序。
+# 改这里必须同时改 glyphs/ 与 Kanesumi 的 GlyphName 枚举（那条同步由 Rust 侧测试双向校验）。
+
+chevron-down
+chevron-up
+chevron-left
+chevron-right
+check
+minus
+close
+hamburger
+more-horizontal
+more-vertical
+search
+add
+star
+info
+warning
+error
+
+# 预留（合成器 SSD 走元件层时才建，现在不存在）：
+# window-close
+# window-minimize
+# window-maximize
+# window-restore
