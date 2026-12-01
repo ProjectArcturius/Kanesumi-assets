@@ -14,6 +14,7 @@
             <Color x:Key="KControlFillColor">#FF333333</Color>
             <Color x:Key="KControlStrokeColor">#FF333333</Color>
             <Color x:Key="KControlStrokeStrongColor">#FF9AA0A6</Color>
+            <Color x:Key="KPressTintColor">#22FFFFFF</Color>
             <SolidColorBrush x:Key="KBackgroundBrush" Color="{StaticResource KBackgroundColor}" />
             <SolidColorBrush x:Key="KSurfaceBrush" Color="{StaticResource KSurfaceColor}" />
             <SolidColorBrush x:Key="KSurfaceVariantBrush" Color="{StaticResource KSurfaceVariantColor}" />
@@ -24,6 +25,7 @@
             <SolidColorBrush x:Key="KControlFillBrush" Color="{StaticResource KControlFillColor}" />
             <SolidColorBrush x:Key="KControlStrokeBrush" Color="{StaticResource KControlStrokeColor}" />
             <SolidColorBrush x:Key="KControlStrokeStrongBrush" Color="{StaticResource KControlStrokeStrongColor}" />
+            <SolidColorBrush x:Key="KPressTintBrush" Color="{StaticResource KPressTintColor}" />
         </ResourceDictionary>
         <ResourceDictionary x:Key="Light">
             <Color x:Key="KBackgroundColor">#FFFAFAFA</Color>
@@ -36,6 +38,7 @@
             <Color x:Key="KControlFillColor">#33000000</Color>
             <Color x:Key="KControlStrokeColor">#66000000</Color>
             <Color x:Key="KControlStrokeStrongColor">#CC000000</Color>
+            <Color x:Key="KPressTintColor">#14000000</Color>
             <SolidColorBrush x:Key="KBackgroundBrush" Color="{StaticResource KBackgroundColor}" />
             <SolidColorBrush x:Key="KSurfaceBrush" Color="{StaticResource KSurfaceColor}" />
             <SolidColorBrush x:Key="KSurfaceVariantBrush" Color="{StaticResource KSurfaceVariantColor}" />
@@ -46,6 +49,7 @@
             <SolidColorBrush x:Key="KControlFillBrush" Color="{StaticResource KControlFillColor}" />
             <SolidColorBrush x:Key="KControlStrokeBrush" Color="{StaticResource KControlStrokeColor}" />
             <SolidColorBrush x:Key="KControlStrokeStrongBrush" Color="{StaticResource KControlStrokeStrongColor}" />
+            <SolidColorBrush x:Key="KPressTintBrush" Color="{StaticResource KPressTintColor}" />
         </ResourceDictionary>
     </ResourceDictionary.ThemeDictionaries>
     <!-- 强调色是运行时值：sec-w 由 KanesumiAccent 读系统强调色写回此画刷。 -->

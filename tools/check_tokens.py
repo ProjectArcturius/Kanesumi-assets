@@ -35,6 +35,7 @@ COLOR_KEYS = {
     "controlFill",
     "controlStroke",
     "controlStrokeStrong",
+    "pressTint",
 }
 
 errors = []

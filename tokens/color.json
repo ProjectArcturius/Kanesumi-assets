@@ -13,7 +13,8 @@
     "onSurfaceVariant": "#9AA0A6",
     "controlFill": "#333333",
     "controlStroke": "#333333",
-    "controlStrokeStrong": "#9AA0A6"
+    "controlStrokeStrong": "#9AA0A6",
+    "pressTint": "#22FFFFFF"
   },
   "light": {
     "background": "#FAFAFA",
@@ -25,6 +26,7 @@
     "onSurfaceVariant": "#5A5F66",
     "controlFill": "#33000000",
     "controlStroke": "#66000000",
-    "controlStrokeStrong": "#CC000000"
+    "controlStrokeStrong": "#CC000000",
+    "pressTint": "#14000000"
   }
 }
