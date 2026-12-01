@@ -18,7 +18,9 @@
 | `GuitaristRin/Kanesumi-sec-a` | `third_party/kanesumi-assets` | `b05370d` |
 
 升级顺序：先推本仓 `main`，再逐宿主 `checkout` 新提交并 `git add` 子模块，所有宿主钉**同一**提交。
-跨仓规矩与常见跑错见 `ProjectArcturius/Kanesumi` 的 `docs/REPO_MAP.md`。
+宿主钉的是**内容提交**；本仓 `main` 上之后的纯文档提交不必逐宿主跟进。任何时刻以
+`git submodule status` 为准，三处必须一致。跨仓规矩与常见跑错见
+`ProjectArcturius/Kanesumi` 的 `docs/REPO_MAP.md`。
 
 ## 边界（先读这条）
 
