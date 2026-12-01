@@ -9,6 +9,17 @@
 | Android 扇区（Kotlin） | `GuitaristRin/Kanesumi-sec-a` | submodule 挂到 `third_party/kanesumi-assets`；Gradle `srcDir` 指 `generated/kotlin/`，**零拷贝** |
 | Windows 扇区（UWP + WinUI2） | `ProjectArcturius/kanesumi-sec-w` | submodule 挂到 `assets/kanesumi-assets`；XAML/C# 取 `generated/xaml/` |
 
+## 指针（2026-12-01）
+
+| 宿主 | 子模块路径 | 当前钉 |
+|---|---|---|
+| `ProjectArcturius/Kanesumi` | `assets/kanesumi-assets` | `b05370d` |
+| `ProjectArcturius/kanesumi-sec-w` | `assets/kanesumi-assets` | `b05370d` |
+| `GuitaristRin/Kanesumi-sec-a` | `third_party/kanesumi-assets` | `b05370d` |
+
+升级顺序：先推本仓 `main`，再逐宿主 `checkout` 新提交并 `git add` 子模块，所有宿主钉**同一**提交。
+跨仓规矩与常见跑错见 `ProjectArcturius/Kanesumi` 的 `docs/REPO_MAP.md`。
+
 ## 边界（先读这条）
 
 - **L0 只放控件自身构图与设计语言需要的东西**：兼容性底纹图形、颜色、排版、几何、缓动、动画时长。
