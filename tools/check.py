@@ -141,5 +141,14 @@ def main():
     return 0
 
 
+def main_all():
+    """一条命令跑全部判据：图形规格 + 设计 token。"""
+    glyph_rc = main()
+    import check_tokens
+
+    token_rc = check_tokens.main()
+    return 1 if (glyph_rc or token_rc) else 0
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main_all())

@@ -1,0 +1,23 @@
+{
+  "$source": "kanesumi-anim/src/presets.rs（DURATION_* 常量，均带一手源注释）",
+  "$comment": "时长单位为毫秒。这是扇区无关的动画时长真源；应用可另设覆盖，但控件不变量以本表为准。",
+  "version": 1,
+  "durationsMs": {
+    "standard":         250,
+    "sheetAppear":      300,
+    "sheetDismiss":     260,
+    "quickSwitch":      167,
+    "coverFade":        400,
+    "colorTransition":  300,
+    "toggleFlip":       150,
+    "indeterminate":    2000,
+    "overlayOpen":      383,
+    "overlayClose":     216,
+    "dialogEnter":      500,
+    "dialogFadeIn":     167,
+    "dialogFadeOut":    83,
+    "expanderExpand":   333,
+    "expanderCollapse": 167,
+    "expanderChevron":  100
+  }
+}

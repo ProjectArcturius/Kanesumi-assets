@@ -1,0 +1,30 @@
+{
+  "$source": "kanesumi-core/src/colors.rs（MetroColors::dark/light，2026-10-04 用户裁定 K-79 Lumia 方案）+ accent.rs 默认强调色",
+  "$comment": "扇区无关的语义颜色真源。颜色格式 #RRGGBB 或 #AARRGGBB。强调色是运行时值，defaultAccent 只作读不到系统强调色时的兜底。",
+  "version": 1,
+  "defaultAccent": "#2D6FE0",
+  "dark": {
+    "background": "#000000",
+    "surface": "#171717",
+    "surfaceVariant": "#333333",
+    "divider": "#333333",
+    "onBackground": "#FFFFFF",
+    "onSurface": "#FFFFFF",
+    "onSurfaceVariant": "#9AA0A6",
+    "controlFill": "#333333",
+    "controlStroke": "#333333",
+    "controlStrokeStrong": "#9AA0A6"
+  },
+  "light": {
+    "background": "#FAFAFA",
+    "surface": "#FFFFFF",
+    "surfaceVariant": "#F0F0F0",
+    "divider": "#D6D6D6",
+    "onBackground": "#1A1A1A",
+    "onSurface": "#1A1A1A",
+    "onSurfaceVariant": "#5A5F66",
+    "controlFill": "#33000000",
+    "controlStroke": "#66000000",
+    "controlStrokeStrong": "#CC000000"
+  }
+}

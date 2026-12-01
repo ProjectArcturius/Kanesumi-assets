@@ -1,0 +1,14 @@
+{
+  "$source": "kanesumi-anim/src/easings.rs（CURVE_UWP_OPEN / CURVE_UWP_CLOSE / CURVE_EASE_OUT_CUBIC）+ sokuou UwpEasing 精确等价三次贝塞尔",
+  "$comment": "值均为 cubic-bezier(x1, y1, x2, y2)。UWP Quadratic/Cubic EaseOut 可精确表示为三次贝塞尔，不是近似。",
+  "version": 1,
+  "curves": {
+    "uwpOpen":       [0.1, 0.9, 0.2, 1.0],
+    "uwpClose":      [0.7, 0.0, 1.0, 0.5],
+    "easeOutCubic":  [0.33, 1.0, 0.68, 1.0],
+    "metroDefault":  [0.333333, 0.666667, 0.666667, 1.0],
+    "metroCubic":    [0.333333, 1.0, 0.666667, 1.0],
+    "standard":      [0.2, 0.0, 0.0, 1.0],
+    "linear":        [0.0, 0.0, 1.0, 1.0]
+  }
+}

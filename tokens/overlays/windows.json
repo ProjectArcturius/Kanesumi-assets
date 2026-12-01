@@ -1,0 +1,9 @@
+{
+  "$source": "Kanesumi.Xaml / Kanesumi-sec-w（UWP + WinUI2 Version1，目标观感 Win10）",
+  "$comment": "平台覆盖：Windows 桌面专属值与宿主约定。sec-w 只做薄皮，不自绘替代平台控件。",
+  "cornerRadius": 0,
+  "accentSource": "system",
+  "iconFont": "Segoe MDL2 Assets",
+  "controlsResourcesVersion": "Version1",
+  "win10Look": true
+}

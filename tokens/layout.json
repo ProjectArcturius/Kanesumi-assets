@@ -1,0 +1,15 @@
+{
+  "$source": "kanesumi-core/src/tokens.rs（Spacing / Tokens，直角 + 4px 网格）+ sizes.rs（几何常量）",
+  "$comment": "扇区无关的几何 token。单位有效像素。平台专属触控/桌面数值放 overlays/。",
+  "version": 1,
+  "cornerRadius": 0,
+  "spacing": { "s4": 4, "s8": 8, "s12": 12, "s16": 16, "s24": 24, "s32": 32 },
+  "iconSizes": { "12": 12, "16": 16, "20": 20, "24": 24, "32": 32, "48": 48 },
+  "listRowMinHeight": 40,
+  "sidebarRowHeight": 32,
+  "sidebarSelectionBarWidth": 4,
+  "formColumnWidth": 600,
+  "formRelatedWidth": 240,
+  "buttonPaddingTop": 5,
+  "buttonPaddingBottom": 6
+}

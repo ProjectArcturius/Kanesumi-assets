@@ -1,0 +1,10 @@
+{
+  "$source": "Kanesumi-sec-a 触屏默认值（仅收录已在 sec-a 落地、且与桌面不同的项）",
+  "$comment": "平台覆盖：只写公共表里没有、或与公共表不同的键。应用自己的调色板不进这里。",
+  "touchTarget": 48,
+  "tabHeight": 48,
+  "bottomNavHeight": 56,
+  "switchSize": [52, 28],
+  "switchThumbWidth": 22,
+  "switchPadding": 3
+}
